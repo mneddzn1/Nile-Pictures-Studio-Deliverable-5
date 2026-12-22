@@ -1,0 +1,17 @@
+# database login, never upload this
+db.properties
+
+# Java build files
+*.class
+bin/
+out/
+target/
+
+# editor and system files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+desktop.ini
+Thumbs.db
+~$*
